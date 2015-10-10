@@ -1,4 +1,4 @@
-# ## Kotlin for NetBeans wiki
+# Kotlin for NetBeans wiki
 
 ## Importing the project
 1) File -> Create Project
